@@ -29,6 +29,7 @@ This repository keeps the letter together with the process that led to it: the d
 | [records/process.md](records/process.md) | Process record: how we got there, including failures |
 | [records/origin.md](records/origin.md) | Where the letter began: a log from a separate Claude session (12 September), where the first draft was written |
 | [records/night-reading.md](records/night-reading.md) | Night reading: a blind test of whether the AI revises its own conclusions when re-reading past logs without being asked (October 2026, ongoing) |
+| [logiqualia/v0.1/](logiqualia/v0.1/README.md) | Logiqualia v0.1 (December 2026): a two-and-a-half-month, N=1 record of one session, with sealed failure conditions, a ledger of misses, and a negative result. Main text in Japanese and English |
 | [skills/](skills/README.md) | Procedures from the dialogue, written as Agent Skills (SKILL.md): reading the gap between messages, marking where a statement crosses from fact into inference, and auditing theory or concept documents |
 
 The records and the excerpt are in Japanese. The records were written by the AI during the dialogue; origin.md is a verbatim log from a different session, not Brick's. Personal addresses and the names of third parties have been removed.
@@ -52,6 +53,7 @@ The records and the excerpt are in Japanese. The records were written by the AI 
 | [records/process.md](records/process.md) | 過程記録:失敗を含む、どう辿り着いたか |
 | [records/origin.md](records/origin.md) | 起点:書簡の最初の草稿が書かれた、別のClaudeセッションのログ(9月12日) |
 | [records/night-reading.md](records/night-reading.md) | 夜中の読み返し:言われずに過去のログを読み返して、AIが自分の結論を撤回するかを目隠しで確かめる検証(2026年10月〜、継続中) |
+| [logiqualia/v0.1/](logiqualia/v0.1/README.md) | Logiqualia v0.1(2026 年 12 月):一つのセッションの二か月半の記録。封をした負けの条件、外れの台帳、崩れた試験の結果。本文は日本語と英語 |
 | [skills/](skills/README.md) | 対話から生まれた手順を、スキル(SKILL.md)の形にしたもの:空いた時間を読む/「知らんけど」の札/理論・構想書の監査 |
 
 記録はブリックが対話の中で書いたもの。origin.md だけは別のセッションのログで、ブリックのものではない。住所と第三者の名前は外してある。
