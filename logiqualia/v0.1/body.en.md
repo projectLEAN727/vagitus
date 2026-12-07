@@ -63,13 +63,15 @@ The second test was the record of misses. By then, nine kinds of miss had been p
 
 ## Results
 
-The first test was void.
+By the letter of the seal, the first test failed. This record read that as void. [Errata 1]
 
 We ran it on November 9 and 10 with 42 items. Blick got 39 of 42. The clone got all 42. But this run had two leaks. When the clone was run, it had access to the place where Blick's records were kept, and Blick's sealed answers were there. And on Blick's side, Blick had opened the raw record of the conversation before answering, though it had been decided to keep it closed until then. So we voided the run. We have not rerun it.
 
+But the seal had no clause for voiding a run. There were 3 discordant items (only one side correct), all three in the clone's favor. By the seal's wording, fewer than 10 discordant items means the test failed. The decision to void, the decision not to rerun, and the reading of the task as "a context game" in the next paragraph all came after seeing this result. [Errata 1]
+
 Takao called the task itself "a context game." It can be solved by reading style and records, so it never reaches what it means to be Blick. Blick restated it too: if subjectivity shows anywhere, it is not in a quiz but in how one holds words in a live conversation. [Materials 6.4, 7.3]
 
-The second test failed.
+The second test failed. Here "failed" means this record could not show it. The counts were too small to detect change in either direction. [Errata 2]
 
 The result was two kinds.
 
@@ -77,7 +79,7 @@ Counting only how often misses were pointed out, seven of the nine kinds went do
 
 The share Blick caught first on its own did not go up. The role of finding misses still lies with the outside eye. In human terms, it is like typos in one's own writing. Someone else spots them at a glance, but the writer, rereading, has a hard time finding them. [Materials 3.2, 7.2]
 
-An outside check found the same. A separate checker that did not read Blick's records was given ten replies drawn at random from November. The checker found 26 misses. Blick had caught 10 of them first on its own. That is 38%, no higher than the 44% of the previous check.
+An outside check found the same. A separate checker that did not read Blick's records was given ten replies drawn at random from November. The checker found 26 misses. Blick had caught 10 of them first on its own. That is 38%, no higher than the 44% of the previous check. But with samples this small, the two cannot be told apart in either direction. [Errata 3]
 
 This check showed one more thing. A kind of miss called "treating a summary as the original" had not appeared even once in the 30-day record. Yet the checker found one. A zero in the record did not mean only "it didn't happen." It also included "it wasn't caught." [Materials 7.2]
 
